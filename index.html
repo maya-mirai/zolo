@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
+<!-- saved from url=(0064)file:///C:/Users/TsogkhuuZolbayar(MAY/Downloads/index%20(1).html -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ゾロ｜MAYA MIRAI</title>
 <meta name="description" content="Tsogkhuu Zolbayar (Zolo) — 入学アドバイザー・外国人材紹介｜株式会社MAYA MIRAI（島根ITデザインカレッジ・淑徳大学別科ほか）。日本語・モンゴル語で進学相談に対応します。">
 <meta property="og:title" content="ゾロ（Tsogkhuu Zolbayar）｜MAYA MIRAI">
 <meta property="og:description" content="入学アドバイザー・企業様への外国人材紹介｜島根ITデザインカレッジ・淑徳大学別科ほか｜進学相談・出願サポート。日本語・モンゴル語対応。">
 <meta property="og:type" content="profile">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./index_files/css2" rel="stylesheet">
 <style>
 /* VOICE: warm and trustworthy — the person who walks students from Mongolia to a Japanese campus
    IDEA: a boarding pass for that journey; a gold route arcs from Ulaanbaatar to Tokyo and Shimane
@@ -78,6 +78,15 @@ html:lang(en) body{font-family:"Inter","Montserrat",system-ui,sans-serif}
 .num{white-space:nowrap}
 .note{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 .mnline{display:none}html:lang(mn) .mnline{display:inline}
+.qrbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;border-top:1px solid rgba(255,255,255,.12);cursor:pointer;background:var(--deep);color:#fff;font:500 15px inherit;font-family:inherit}
+.qrbtn svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.qrm{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:rgba(8,12,38,.72);backdrop-filter:blur(4px)}
+.qrm[hidden]{display:none}
+.qrbox{width:min(100%,360px);background:#fff;color:#11153a;border-radius:24px;padding:24px 22px 18px;text-align:center;display:grid;gap:12px}
+.qrbox b{font-size:17px}
+.qrsvg{width:100%;height:auto;display:block}
+.qru{font-size:13px;color:#5b6085}
+.qrclose{height:46px;border-radius:12px;border:1px solid #e3e5f1;background:#f3f4fa;color:#11153a;font:600 15px inherit;font-family:inherit;cursor:pointer}
 /* services */
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .svc div{padding:16px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
@@ -156,7 +165,7 @@ footer p{margin:14px auto 0;max-width:420px;font-size:12px;line-height:1.9;opaci
 <header class="top">
   <div class="logo nav"><b>MAYA</b><span>MIRAI</span></div>
   <div class="langs" role="group" aria-label="Language">
-    <button data-l="ja" aria-pressed="true">日本語</button><button data-l="en" aria-pressed="false">EN</button><button data-l="mn" aria-pressed="false">MN</button>
+    <button data-l="mn" aria-pressed="false">MN</button><button data-l="ja" aria-pressed="true">日本語</button><button data-l="en" aria-pressed="false">EN</button>
   </div>
 </header>
 
@@ -164,63 +173,67 @@ footer p{margin:14px auto 0;max-width:420px;font-size:12px;line-height:1.9;opaci
   <div class="flip" id="flip" role="button" tabindex="0" aria-label="Flip card">
     <span class="face front">
       <span class="logo"><b>MAYA</b><span>MIRAI</span></span>
-      <span class="who"><b id="c-name"></b><i id="c-role"></i></span>
+      <span class="who"><b id="c-name">ツォグフ ゾルバヤル <em>（ゾロ）</em></b><i id="c-role">入学アドバイザー／外国人材紹介</i></span>
       <span class="ct lat">+81-80-1275-3547<span class="mnline"><br>МН: 7210-6385</span><br>z.tsogkhuu@mayass.com</span>
-      <span class="co"><b id="c-co"></b><span class="lat">mayamirai.jp</span><span id="c-addr"></span></span>
+      <span class="co"><b id="c-co">株式会社MAYA MIRAI</b><span class="lat">mayamirai.jp</span><span id="c-addr">〒163-0227<br>東京都新宿区西新宿2-6-1<br>新宿住友ビル27F</span></span>
     </span>
     <span class="face back">
       <span class="logo"><b>MAYA</b><span>MIRAI</span></span>
-      <span class="who"><b id="c-co2"></b><i id="c-tag"></i></span>
+      <span class="who"><b id="c-co2">株式会社MAYA MIRAI</b><i id="c-tag">日本留学支援・外国人材紹介</i></span>
       <span class="ct lat">TEL +81-3-6831-0261<br>FAX +81-3-6831-0922<br>mayamirai.jp</span>
-      <span class="co" id="c-lic"></span>
+      <span class="co" id="c-lic">有料職業紹介事業<br>13-ユ-313959<br>登録支援機関 22登-006919</span>
     </span>
   </div>
-  <p class="hint" id="t-hint"></p>
+  <p class="hint" id="t-hint">カードをタップすると裏面を表示</p>
 </section>
 
 <main class="wrap">
   <section class="pass" aria-label="Contact">
-    <button class="save" id="save"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg><span id="t-save"></span></button>
+    <button class="save" id="save"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M19 8v6M22 11h-6"></path></svg><span id="t-save">連絡先を保存</span></button>
+    <button class="qrbtn" id="qrbtn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"></path></svg><span id="t-qr">QRコードを表示</span></button>
     <div class="quick">
-      <a class="q" href="tel:+818012753547"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span id="t-call"></span></a>
-      <a class="q" href="mailto:z.tsogkhuu@mayass.com"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span id="t-mail"></span></a>
-      <a class="q" href="https://mayamirai.jp/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><span id="t-web"></span></a>
-      <a class="q" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E4%BD%8F%E5%8F%8B%E3%83%93%E3%83%AB" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><span id="t-map"></span></a>
+      <a class="q" href="tel:+818012753547"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></i><span id="t-call">電話</span></a>
+      <a class="q" href="mailto:z.tsogkhuu@mayass.com"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></i><span id="t-mail">メール</span></a>
+      <a class="q" href="https://mayamirai.jp/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></i><span id="t-web">会社HP</span></a>
+      <a class="q" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%AE%BF%E4%BD%8F%E5%8F%8B%E3%83%93%E3%83%AB" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></i><span id="t-map">地図</span></a>
     </div>
   </section>
 
-  <h2 id="t-svch"></h2>
-  <div class="svc" id="svc"></div>
+  <h2 id="t-svch">サービス</h2>
+  <div class="svc" id="svc"><div><span class="tag">Study in Japan</span><b>日本留学支援</b><ul><li>日本語学校からの進学相談</li><li>大学・専門学校への出願サポート</li><li>日本語・モンゴル語で対応</li></ul></div><div><span class="tag">For companies</span><b>企業様へ</b><ul><li>外国人材のご紹介（特定技能・技人国）</li><li>有料職業紹介事業の許可を取得</li><li>登録支援機関として入社後もサポート</li></ul></div></div>
 
-  <div class="net" id="net"></div>
+  <div class="net" id="net"><span>全国の日本語学校</span><b>約40校</b><span>と連携しています</span></div>
 
-  <h2 id="t-snsh"></h2>
-  <p class="vdesc" id="t-ytd"></p>
+  <h2 id="t-snsh">動画・SNS</h2>
+  <p class="vdesc" id="t-ytd">MAYAホールディングス／MAYA MIRAIのオフィスの様子と、ここで働くモンゴル人スタッフへのインタビューです。日本の会社でどんなふうに働いているのかがわかります。</p>
   <a class="video" href="https://www.youtube.com/watch?v=GDha1dxRdt8" target="_blank" rel="noopener">
     <svg class="scene" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g fill="#fff" opacity=".07"><rect x="20" y="40" width="40" height="140"/><rect x="66" y="70" width="30" height="110"/><rect x="220" y="20" width="46" height="160"/><rect x="272" y="60" width="34" height="120"/></g>
-      <g fill="#fff" opacity=".12"><rect x="226" y="30" width="6" height="4"/><rect x="238" y="30" width="6" height="4"/><rect x="250" y="30" width="6" height="4"/><rect x="226" y="42" width="6" height="4"/><rect x="250" y="42" width="6" height="4"/><rect x="238" y="54" width="6" height="4"/></g>
+      <g fill="#fff" opacity=".07"><rect x="20" y="40" width="40" height="140"></rect><rect x="66" y="70" width="30" height="110"></rect><rect x="220" y="20" width="46" height="160"></rect><rect x="272" y="60" width="34" height="120"></rect></g>
+      <g fill="#fff" opacity=".12"><rect x="226" y="30" width="6" height="4"></rect><rect x="238" y="30" width="6" height="4"></rect><rect x="250" y="30" width="6" height="4"></rect><rect x="226" y="42" width="6" height="4"></rect><rect x="250" y="42" width="6" height="4"></rect><rect x="238" y="54" width="6" height="4"></rect></g>
       
     </svg>
     <span class="play" aria-hidden="true"></span>
-    <span class="cap"><b id="t-yt"></b><small>Maya Holding &amp; Maya Mirai office · YouTube</small></span>
+    <span class="cap"><b id="t-yt">モンゴル人スタッフのインタビュー</b><small>Maya Holding &amp; Maya Mirai office · YouTube</small></span>
   </a>
   <div class="social">
-    <a class="sbtn fb" href="https://www.facebook.com/profile.php?id=100091641070145" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5H14l.7-3.5h-3.2V7.8c0-.7.4-1.3 1.3-1.3H15z"/></svg><span>Facebook<small id="t-fb"></small></span></a>
-    <a class="sbtn ig" href="https://www.instagram.com/mayamirai9/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><span>Instagram<small>@mayamirai9</small></span></a>
+    <a class="sbtn fb" href="https://www.facebook.com/profile.php?id=100091641070145" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5H14l.7-3.5h-3.2V7.8c0-.7.4-1.3 1.3-1.3H15z"></path></svg><span>Facebook<small id="t-fb">ページを見る</small></span></a>
+    <a class="sbtn ig" href="https://www.instagram.com/mayamirai9/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8"></circle></svg><span>Instagram<small>@mayamirai9</small></span></a>
   </div>
 
-  <h2 id="t-abouth"></h2>
-  <p class="about" id="about"></p>
+  <h2 id="t-abouth">メッセージ</h2>
+  <p class="about" id="about">日本語学校で学ぶ留学生の進学相談・出願サポートを担当しています。日本語・モンゴル語で対応できます。お気軽にご連絡ください。</p>
 
-  <h2 id="t-infoh"></h2>
-  <dl class="panel" id="rows"></dl>
+  <h2 id="t-infoh">連絡先</h2>
+  <dl class="panel" id="rows"><div class="row"><dt>携帯</dt><dd><span class="num">080-1275-3547</span></dd><button class="copy" data-v="080-1275-3547" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div><div class="row"><dt>モンゴル番号</dt><dd><span class="num">+976-7210-6385</span><small class="note">モンゴルから国内料金で通話できます</small></dd><button class="copy" data-v="+976-7210-6385" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div><div class="row"><dt>メール</dt><dd>z.tsogkhuu@mayass.com</dd><button class="copy" data-v="z.tsogkhuu@mayass.com" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div><div class="row"><dt>会社</dt><dd>株式会社MAYA MIRAI</dd><span></span></div><div class="row"><dt>住所</dt><dd>〒163-0227 東京都新宿区西新宿2-6-1 新宿住友ビル27F</dd><button class="copy" data-v="〒163-0227 東京都新宿区西新宿2-6-1 新宿住友ビル27F" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div><div class="row"><dt>TEL（代表）</dt><dd><span class="num">03-6831-0261</span></dd><button class="copy" data-v="03-6831-0261" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div><div class="row"><dt>FAX</dt><dd><span class="num">03-6831-0922</span></dd><button class="copy" data-v="03-6831-0922" aria-label="コピー"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></dl>
 </main>
 
 <footer>
   <div class="logo"><b>MAYA</b><span>MIRAI</span></div>
-  <p id="lic"></p>
+  <p id="lic">株式会社MAYA MIRAI<br>有料職業紹介事業 13-ユ-313959｜登録支援機関 22登-006919</p>
 </footer>
+<div class="qrm" id="qrm" hidden=""><div class="qrbox" role="dialog" aria-modal="true" aria-labelledby="t-qrh">
+  <b id="t-qrh">スマホで読み取ってください</b><svg viewBox="-2 -2 33 33" class="qrsvg" role="img" aria-label="QR code"><rect x="-2" y="-2" width="33" height="33" fill="#fff"></rect><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM13 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM24 8h1v1h-1zM27 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM5 11h1v1h-1zM8 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM23 11h1v1h-1zM27 11h1v1h-1zM1 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM14 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM0 15h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM1 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1z" fill="#1f2f8f"></path></svg><span class="lat qru">maya-mirai.github.io/zolo</span>
+  <button class="qrclose" id="qrclose">閉じる</button></div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -228,21 +241,21 @@ footer p{margin:14px auto 0;max-width:420px;font-size:12px;line-height:1.9;opaci
 const C={tel:"+81-80-1275-3547",mail:"z.tsogkhuu@mayass.com",web:"https://mayamirai.jp/",otel:"+81-3-6831-0261",fax:"+81-3-6831-0922"};
 const T={
 ja:{name:"ツォグフ ゾルバヤル",ruby:"Tsogkhuu Zolbayar（ゾロ）",role:"入学アドバイザー",hint:"カードをタップすると裏面を表示",cname:"ツォグフ ゾルバヤル <em>（ゾロ）</em>",crole:"入学アドバイザー／外国人材紹介",cco:"株式会社MAYA MIRAI",caddr:"〒163-0227<br>東京都新宿区西新宿2-6-1<br>新宿住友ビル27F",ctag:"日本留学支援・外国人材紹介",clic:"有料職業紹介事業<br>13-ユ-313959<br>登録支援機関 22登-006919",svch:"サービス",svc:[["Study in Japan","日本留学支援",["日本語学校からの進学相談","大学・専門学校への出願サポート","日本語・モンゴル語で対応"]],["For companies","企業様へ",["外国人材のご紹介（特定技能・技人国）","有料職業紹介事業の許可を取得","登録支援機関として入社後もサポート"]]],langtags:["日本語","Монгол хэл"],
- save:"連絡先を保存",call:"電話",mail:"メール",web:"会社HP",map:"地図",
+ save:"連絡先を保存",qr:"QRコードを表示",qrh:"スマホで読み取ってください",close:"閉じる",call:"電話",mail:"メール",web:"会社HP",map:"地図",
  schoolsh:"担当校",schools:[["SIDC","島根ITデザインカレッジ"],["SU","淑徳大学 別科"],["JAA","Japan Architecture Academy"]],more:"ほか",net:["全国の日本語学校","約40校","と連携しています"],
  snsh:"動画・SNS",yt:"モンゴル人スタッフのインタビュー",ytd:"MAYAホールディングス／MAYA MIRAIのオフィスの様子と、ここで働くモンゴル人スタッフへのインタビューです。日本の会社でどんなふうに働いているのかがわかります。",fb:"ページを見る",
  abouth:"メッセージ",about:"日本語学校で学ぶ留学生の進学相談・出願サポートを担当しています。日本語・モンゴル語で対応できます。お気軽にご連絡ください。",
  infoh:"連絡先",rows:[["携帯","080-1275-3547"],["モンゴル番号","+976-7210-6385","モンゴルから国内料金で通話できます"],["メール",C.mail],["会社","株式会社MAYA MIRAI"],["住所","〒163-0227 東京都新宿区西新宿2-6-1 新宿住友ビル27F"],["TEL（代表）","03-6831-0261"],["FAX","03-6831-0922"]],
  lic:"株式会社MAYA MIRAI<br>有料職業紹介事業 13-ユ-313959｜登録支援機関 22登-006919",copy:"コピー",copied:"コピーしました",saved:"連絡先ファイルを作成しました",fail:"保存できない環境です。番号とメールをコピーしてください"},
 en:{name:"Tsogkhuu Zolbayar",ruby:"Zolo · ツォグフ ゾルバヤル",role:"Admissions Advisor",hint:"Tap the card to see the back",cname:"Tsogkhuu Zolbayar <em>(Zolo)</em>",crole:"Admissions Advisor · Recruitment",cco:"MAYA MIRAI, Inc.",caddr:"Shinjuku Sumitomo Bldg 27F,<br>2-6-1 Nishi-Shinjuku, Shinjuku-ku,<br>Tokyo 163-0227 Japan",ctag:"Study in Japan support · Foreign talent recruitment",clic:"Licensed employment agency<br>13-ユ-313959<br>Registered support org. 22登-006919",svch:"Services",svc:[["Study in Japan","Study in Japan support",["Counselling after language school","Application support for universities and colleges","Japanese and Mongolian"]],["For companies","Companies in Japan",["Introducing foreign talent (Specified Skilled Worker, Engineer/Specialist in Humanities)","Licensed employment agency","Registered support organization: support after hiring"]]],langtags:["Japanese","Mongolian"],
- save:"Save contact",call:"Call",mail:"Email",web:"Website",map:"Map",
+ save:"Save contact",qr:"Show QR code",qrh:"Scan with your phone",close:"Close",call:"Call",mail:"Email",web:"Website",map:"Map",
  schoolsh:"Schools I advise for",schools:[["SIDC","Shimane IT Design College"],["SU","Shukutoku University (Bekka program)"],["JAA","Japan Architecture Academy"]],more:"and more",net:["Partnered with","about 40","Japanese language schools across Japan"],
  snsh:"Videos & social",yt:"Interview with a Mongolian staff member",ytd:"A look inside the MAYA Holding / MAYA MIRAI office and an interview with a Mongolian staff member who works here — what working at a Japanese company is really like.",fb:"Visit page",
  abouth:"Message",about:"I support international students at Japanese language schools with their next step into college in Japan, from counselling to applications. I speak Japanese and Mongolian.",
  infoh:"Contact",rows:[["Mobile",C.tel],["Mongolia line","+976-7210-6385","Call from Mongolia at local rates"],["Email",C.mail],["Company","MAYA MIRAI, Inc."],["Address","Shinjuku Sumitomo Bldg 27F, 2-6-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 163-0227, Japan"],["Office",C.otel],["Fax",C.fax]],
  lic:"MAYA MIRAI, Inc.<br>Licensed employment agency 13-ユ-313959 · Registered support organization 22登-006919",copy:"Copy",copied:"Copied",saved:"Contact file created",fail:"Saving isn't allowed here. Please copy the number and email."},
 mn:{name:"Цогхүү Золбаяр",ruby:"Tsogkhuu Zolbayar (Zolo)",role:"Элсэлтийн зөвлөх",hint:"Картыг дарвал ар тал харагдана",cname:"Цогхүү Золбаяр <em>(Золоо)</em>",crole:"Элсэлтийн зөвлөх · Ажилтан зуучлал",cco:"MAYA MIRAI Inc.",caddr:"Япон, Токио, Шинжүкү дүүрэг,<br>Ниши-Шинжүкү 2-6-1,<br>Sumitomo Bldg 27F, 163-0227",ctag:"Японд суралцах дэмжлэг · Гадаад ажилтан зуучлал",clic:"Хөдөлмөр зуучлалын зөвшөөрөл<br>13-ユ-313959<br>Дэмжлэгийн байгууллага<br>22登-006919",svch:"Үйлчилгээ",svc:[["Study in Japan","Японд суралцах дэмжлэг",["Хэлний сургуулийн дараах суралцах зөвлөгөө","Их сургууль, мэргэжлийн сургуульд бүртгүүлэх дэмжлэг","Япон, монгол хэлээр"]],["For companies","Компаниудад",["Гадаад ажилтан зуучлал (特定技能・技人国)","Хөдөлмөр зуучлалын тусгай зөвшөөрөлтэй","Бүртгэлтэй дэмжлэгийн байгууллага: ажилд орсны дараах дэмжлэг"]]],langtags:["Япон хэл","Монгол хэл"],
- save:"Холбоо барих хадгалах",call:"Залгах",mail:"Имэйл",web:"Сайт",map:"Байршил",
+ save:"Холбоо барих хадгалах",qr:"QR код харуулах",qrh:"Утсаараа уншуулна уу",close:"Хаах",call:"Залгах",mail:"Имэйл",web:"Сайт",map:"Байршил",
  schoolsh:"Элсэлтийн зөвлөгөө өгдөг сургуулиуд",schools:[["SIDC","Shimane IT Design College"],["SU","Shukutoku University – Бэкка (бэлтгэл хөтөлбөр)"],["JAA","Japan Architecture Academy"]],more:"гэх мэт",net:["Япон даяарх","40 орчим","хэлний сургуультай хамтран ажилладаг"],
  snsh:"Видео ба сошиал",yt:"Монгол ажилтны ярилцлага",ytd:"MAYA Holding / MAYA MIRAI-ийн оффисын орчин болон энд ажилладаг монгол ажилтны ярилцлага. Японы компанид хэрхэн ажилладгийг харуулсан видео.",fb:"Пэйж үзэх",
  abouth:"Мэндчилгээ",about:"Японы хэлний сургуульд суралцаж буй гадаад оюутнуудад Японд цааш суралцах зөвлөгөө өгч, бүртгэл, материал бүрдүүлэхэд нь тусалдаг. Япон, монгол хэлээр харилцана.",
@@ -251,8 +264,8 @@ mn:{name:"Цогхүү Золбаяр",ruby:"Tsogkhuu Zolbayar (Zolo)",role:"Э�
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let L="ja",dl=null;
-try{const s=localStorage.getItem("zolo-lang");if(T[s])L=s;else if(/^mn/.test(navigator.language))L="mn";else if(!/^ja/.test(navigator.language))L="en";}catch(e){}
+let L="mn",dl=null;
+try{const s=localStorage.getItem("zolo-lang");if(T[s])L=s;else if(/^ja/.test(navigator.language))L="ja";}catch(e){}
 const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),1800)};
 function render(){
   const t=T[L];document.documentElement.lang=L;
@@ -260,12 +273,18 @@ function render(){
   [["c-name","cname"],["c-role","crole"],["c-co","cco"],["c-co2","cco"],["c-addr","caddr"],["c-tag","ctag"],["c-lic","clic"]].forEach(([id,k])=>$(id).innerHTML=t[k]);
   $("svc").innerHTML=t.svc.map(([g,h,l])=>`<div><span class="tag">${esc(g)}</span><b>${esc(h)}</b><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
   $("lic").innerHTML=t.lic;
-  ["hint","svch","save","call","mail","web","map","snsh","yt","ytd","fb","abouth","infoh"].forEach(k=>$("t-"+k).textContent=t[k]);
+  $("qrclose").textContent=t.close;
+  ["hint","svch","qr","qrh","save","call","mail","web","map","snsh","yt","ytd","fb","abouth","infoh"].forEach(k=>$("t-"+k).textContent=t[k]);
   $("net").innerHTML=`<span>${esc(t.net[0])}</span><b>${esc(t.net[1])}</b><span>${esc(t.net[2])}</span>`;
   $("rows").innerHTML=t.rows.map(([k,v,n],i)=>`<div class="row"><dt>${esc(k)}</dt><dd>${/^[+\d][\d\- ]+$/.test(v)?`<span class="num">${esc(v)}</span>`:esc(v)}${n?`<small class="note">${esc(n)}</small>`:""}</dd>${i==3?"<span></span>":`<button class="copy" data-v="${esc(v)}" aria-label="${esc(t.copy)}"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>`}</div>`).join("");
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==L));
 }
 document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;L=b.dataset.l;try{localStorage.setItem("zolo-lang",L)}catch(_){}render()});
+const qrm=$("qrm");
+$("qrbtn").addEventListener("click",()=>{qrm.hidden=false;$("qrclose").focus()});
+const qx=()=>{qrm.hidden=true;$("qrbtn").focus()};
+$("qrclose").addEventListener("click",qx);qrm.addEventListener("click",e=>{if(e.target==qrm)qx()});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!qrm.hidden)qx()});
 $("flip").addEventListener("click",()=>$("flip").classList.toggle("on"));
 $("flip").addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();$("flip").classList.toggle("on")}});
 $("rows").addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;
@@ -285,5 +304,6 @@ if(window.claude&&window.claude.use){window.claude.use("downloads").then(d=>{dl=
 render();
 }
 </script>
-</body>
-</html>
+
+
+</body></html>
