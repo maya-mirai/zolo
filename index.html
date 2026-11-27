@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゾロ｜MAYA MIRAI</title>
+<meta name="description" content="Tsogkhuu Zolbayar (Zolo) — 入学アドバイザー・外国人材紹介｜株式会社MAYA MIRAI（島根ITデザインカレッジ・淑徳大学別科ほか）。日本語・モンゴル語で進学相談に対応します。">
+<meta property="og:title" content="ゾロ（Tsogkhuu Zolbayar）｜MAYA MIRAI">
+<meta property="og:description" content="入学アドバイザー・企業様への外国人材紹介｜島根ITデザインカレッジ・淑徳大学別科ほか｜進学相談・出願サポート。日本語・モンゴル語対応。">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm and trustworthy — the person who walks students from Mongolia to a Japanese campus
+   IDEA: a boarding pass for that journey; a gold route arcs from Ulaanbaatar to Tokyo and Shimane
+   PICTURE: full-bleed navy hero with the route, a monogram seal and the name; a white pass card overlaps it
+   COLOUR and TYPE: MAYA navy dominant, white support, warm gold accent; Montserrat for Latin, Zen Kaku Gothic New for Japanese
+   LAYOUT: one phone-width column; hero → action pass → schools → videos → details → navy footer */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f3f4fa,#080c26);--ink:light-dark(#11153a,#eef0fb);--muted:light-dark(#5b6085,#a3a9cf);
+  --panel:light-dark(#ffffff,#121944);--line:light-dark(#e3e5f1,#232c66);
+  --navy:#1f2f8f;--deep:#0e1858;--gold:#c8a45c;--gold2:#c8a45c;--soft:light-dark(#eef0f8,#18205a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+.lat{font-family:"Montserrat",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+
+/* top + card */
+.top{max-width:560px;margin:0 auto;padding:16px 16px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{line-height:1;text-align:center;font-family:"Montserrat",sans-serif;display:block}
+.logo b{display:block;font-weight:800;letter-spacing:.06em}
+.logo span{display:block;font-weight:600;letter-spacing:.3em}
+.logo.nav b{font-size:20px;color:light-dark(var(--navy),#fff)}.logo.nav span{font-size:8px;margin-top:3px}
+.langs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);padding:3px;border-radius:99px}
+.langs button{font:600 13px "Montserrat",sans-serif;min-width:44px;height:32px;border:0;border-radius:99px;background:none;color:var(--ink);opacity:.7;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--navy);color:#fff;opacity:1}
+.stage{max-width:560px;margin:0 auto;padding:22px 16px 0;perspective:1400px}
+.flip{display:block;position:relative;width:100%;aspect-ratio:91/55;border:0;padding:0;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1);font:inherit;text-align:start;color:inherit}
+.stage{animation:rise .7s ease both}
+.flip.on{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;
+  display:grid;grid-template-columns:1.05fr 1fr;grid-template-rows:auto 1fr auto;padding:6.5% 6% 5.5%;
+  box-shadow:0 2px 0 rgba(255,255,255,.15) inset,0 26px 50px -20px rgba(14,24,88,.55),0 4px 10px rgba(14,24,88,.15)}
+.front{background:linear-gradient(135deg,#2536a6 0%,#1f2f8f 45%,#16236f 100%);color:#fff}
+.front::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.1) 48%,transparent 60%);pointer-events:none}
+.back{background:#fbfaf6;color:#151a3d;transform:rotateY(180deg)}
+.face .logo{grid-column:2;grid-row:1;justify-self:end}
+.face .logo b{font-size:clamp(24px,8.4vw,44px)}
+.face .logo span{font-size:clamp(7px,2.3vw,12px);margin-top:3px}
+.back .logo b{color:#2a3a9c}
+.face .who{grid-column:1/3;grid-row:2;align-self:center;display:block}
+.face .who b{display:block;font-size:clamp(17px,5.4vw,25px);font-weight:600;line-height:1.2}
+.face .who em{font-style:normal;font-weight:500;opacity:.85}
+.face .who i{display:block;font-style:normal;font-size:clamp(11px,3vw,14px);margin-top:4px;opacity:.75}
+.face .ct{grid-column:1;grid-row:3;align-self:end;display:block;font-size:clamp(11px,3.1vw,14px);line-height:1.6}
+.face .co{grid-column:2;grid-row:3;align-self:end;justify-self:end;text-align:end;display:block;font-size:clamp(9px,2.6vw,12px);line-height:1.55;opacity:.9}
+.front #c-addr{display:none}
+@media(min-width:520px){.front #c-addr{display:block;margin-top:4px}}
+.face .co b{display:block;font-size:clamp(8.5px,2.6vw,12.5px);margin-bottom:2px}
+.back .co{color:#555a78}
+.hint{margin:10px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+.hint::before{content:"↻ "}
+@media(prefers-reduced-motion:reduce){.flip{transition:none}.stage{animation:none}}
+
+.net{margin-top:10px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 10px;padding:20px 16px;border-radius:18px;
+  background:var(--panel);border:1px solid var(--line);color:var(--ink);font-weight:500;font-size:15px;text-align:center;position:relative}
+.net::before{content:"";position:absolute;left:50%;top:0;width:40px;height:3px;margin-left:-20px;background:var(--gold);border-radius:0 0 3px 3px}
+.net b{color:light-dark(var(--navy),#c9d2ff);font:800 clamp(30px,9vw,40px)/1 "Montserrat","Zen Kaku Gothic New",sans-serif;letter-spacing:-.01em}
+.vdesc{margin:0 4px 12px;font-size:15px;line-height:1.75}
+/* Mongolian: Cyrillic fonts */
+html:lang(mn) body{font-family:"Inter","Montserrat",system-ui,sans-serif;letter-spacing:-.005em}
+html:lang(mn) h2,html:lang(mn) .face .who b,html:lang(mn) .svc b,html:lang(mn) .net,html:lang(mn) .schools li,html:lang(mn) .video .cap b,html:lang(mn) .save{font-family:"Montserrat","Inter",sans-serif;font-weight:700}
+html:lang(mn) .face .who b{font-weight:600}
+html:lang(mn) .face .who em{font-weight:500}
+html:lang(en) body{font-family:"Inter","Montserrat",system-ui,sans-serif}
+.num{white-space:nowrap}
+.note{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.mnline{display:none}html:lang(mn) .mnline{display:inline}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.svc div{padding:16px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.svc div:last-child{background:var(--deep);color:#fff;border-color:var(--deep)}
+.svc b{display:block;font-size:16px;margin-bottom:6px}
+.svc ul{margin:0;padding:0;list-style:none;font-size:14.5px;line-height:1.75}
+.svc li{padding-left:1em;text-indent:-1em}
+.svc li::before{content:"・";color:var(--gold)}
+.svc .tag{display:inline-block;font:600 11px "Montserrat",sans-serif;letter-spacing:.04em;padding:2px 8px;border-radius:99px;background:light-dark(#eef0fb,#1c2560);margin-bottom:8px}
+.svc div:last-child .tag{background:rgba(255,255,255,.15)}
+@media(max-width:420px){.svc{grid-template-columns:1fr}}
+
+/* pass */
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 0}
+.pass{position:relative;margin-top:22px;background:var(--panel);border-radius:22px;box-shadow:0 18px 40px -16px rgba(14,24,88,.35);border:1px solid var(--line);overflow:hidden;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.pass{animation:none}}
+.save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;border:0;cursor:pointer;
+  background:var(--navy);color:#fff;font:700 16px inherit;font-family:inherit;letter-spacing:.02em}
+.save svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tear{position:relative;height:0;border-top:2px dashed var(--line);margin:0 18px}
+.tear::before,.tear::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--bg)}
+.tear::before{left:-30px}.tear::after{right:-30px}
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:14px 8px}
+.q{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 4px;min-height:72px;text-decoration:none;border-radius:14px;font-size:13px;font-weight:500;text-align:center}
+.q i{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:light-dark(#eef0fb,#1c2560)}
+.q svg{width:22px;height:22px;fill:none;stroke:light-dark(var(--navy),#aab8ff);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.q:active i{transform:scale(.94)}
+
+/* sections */
+h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;margin:34px 4px 12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.schools{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.schools li{position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;font-weight:700;font-size:15px}
+.schools li b{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;color:#fff;font:800 14px "Montserrat",sans-serif}
+.schools li:nth-child(1) b{background:linear-gradient(135deg,#1f8fd6,#1f2f8f)}
+.schools li:nth-child(2) b{background:linear-gradient(135deg,#9a6bd8,#5b2f9f)}
+.schools li:nth-child(3) b{background:linear-gradient(135deg,#e2934a,#a8501c)}
+.schools li.more{border:0;background:none;padding:0 6px;color:var(--muted);font-weight:400;font-size:14px}
+
+.video{display:block;position:relative;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;aspect-ratio:16/9;
+  background:radial-gradient(60% 80% at 75% 30%,#3a4fd0,transparent 70%),linear-gradient(135deg,#141f6e,#070b2b)}
+.video svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.video .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35);transition:transform .2s}
+.video:hover .play{transform:translate(-50%,-50%) scale(1.06)}
+.video .play::after{content:"";border-left:18px solid var(--navy);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px}
+.video .cap{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.video .cap b{display:block;font-size:15px;line-height:1.35}
+.video .cap small{font-size:12px;opacity:.8}
+.social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.sbtn{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 14px;border-radius:16px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);font-weight:700;font-size:14px;line-height:1.25}
+.sbtn svg{flex:none;width:24px;height:24px;fill:none;stroke:light-dark(var(--navy),#c9d2ff);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sbtn small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+
+
+.panel{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:2px 16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row dt{color:var(--muted);font-size:12.5px;line-height:1.4}.row dd{grid-column:1;margin:2px 0 0;font-size:16px;line-height:1.5;overflow-wrap:break-word;font-weight:500}
+.row .copy,.row>span{grid-column:2;grid-row:1/3}
+.copy{display:grid;place-items:center;width:42px;height:42px;padding:0;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:light-dark(var(--navy),#c9d2ff);cursor:pointer}
+.copy svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.copy.ok{background:var(--navy);border-color:var(--navy);color:#fff}
+.about{margin:0;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:18px;font-size:15px;position:relative}
+.about{border-left:3px solid var(--gold)}
+
+footer{margin-top:40px;padding-bottom:calc(34px + env(safe-area-inset-bottom));background:var(--deep);color:#fff;padding:28px 20px 34px;text-align:center}
+footer .logo b{font-size:26px}
+footer p{margin:14px auto 0;max-width:420px;font-size:12px;line-height:1.9;opacity:.7}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14px;transition:.25s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:380px){.quick{grid-template-columns:repeat(2,minmax(0,1fr))}.social{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo nav"><b>MAYA</b><span>MIRAI</span></div>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-l="ja" aria-pressed="true">日本語</button><button data-l="en" aria-pressed="false">EN</button><button data-l="mn" aria-pressed="false">MN</button>
+  </div>
+</header>
+
+<section class="stage" aria-label="Business card">
+  <div class="flip" id="flip" role="button" tabindex="0" aria-label="Flip card">
+    <span class="face front">
+      <span class="logo"><b>MAYA</b><span>MIRAI</span></span>
+      <span class="who"><b id="c-name"></b><i id="c-role"></i></span>
+      <span class="ct lat">+81-80-1275-3547<span class="mnline"><br>МН: 7210-6385</span><br>z.tsogkhuu@mayass.com</span>
+      <span class="co"><b id="c-co"></b><span class="lat">mayamirai.jp</span><span id="c-addr"></span></span>
+    </span>
+    <span class="face back">
+      <span class="logo"><b>MAYA</b><span>MIRAI</span></span>
+      <span class="who"><b id="c-co2"></b><i id="c-tag"></i></span>
+      <span class="ct lat">TEL +81-3-6831-0261<br>FAX +81-3-6831-0922<br>mayamirai.jp</span>
+      <span class="co" id="c-lic"></span>
+    </span>
+  </div>
+  <p class="hint" id="t-hint"></p>
+</section>
+
+<main class="wrap">
+  <section class="pass" aria-label="Contact">
+    <button class="save" id="save"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg><span id="t-save"></span></button>
+    <div class="quick">
+      <a class="q" href="tel:+818012753547"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><span id="t-call"></span></a>
+      <a class="q" href="mailto:z.tsogkhuu@mayass.com"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span id="t-mail"></span></a>
+      <a class="q" href="https://mayamirai.jp/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><span id="t-web"></span></a>
+      <a class="q" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E4%BD%8F%E5%8F%8B%E3%83%93%E3%83%AB" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><span id="t-map"></span></a>
+    </div>
+  </section>
+
+  <h2 id="t-svch"></h2>
+  <div class="svc" id="svc"></div>
+
+  <div class="net" id="net"></div>
+
+  <h2 id="t-snsh"></h2>
+  <p class="vdesc" id="t-ytd"></p>
+  <a class="video" href="https://www.youtube.com/watch?v=GDha1dxRdt8" target="_blank" rel="noopener">
+    <svg class="scene" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="#fff" opacity=".07"><rect x="20" y="40" width="40" height="140"/><rect x="66" y="70" width="30" height="110"/><rect x="220" y="20" width="46" height="160"/><rect x="272" y="60" width="34" height="120"/></g>
+      <g fill="#fff" opacity=".12"><rect x="226" y="30" width="6" height="4"/><rect x="238" y="30" width="6" height="4"/><rect x="250" y="30" width="6" height="4"/><rect x="226" y="42" width="6" height="4"/><rect x="250" y="42" width="6" height="4"/><rect x="238" y="54" width="6" height="4"/></g>
+      
+    </svg>
+    <span class="play" aria-hidden="true"></span>
+    <span class="cap"><b id="t-yt"></b><small>Maya Holding &amp; Maya Mirai office · YouTube</small></span>
+  </a>
+  <div class="social">
+    <a class="sbtn fb" href="https://www.facebook.com/profile.php?id=100091641070145" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5H14l.7-3.5h-3.2V7.8c0-.7.4-1.3 1.3-1.3H15z"/></svg><span>Facebook<small id="t-fb"></small></span></a>
+    <a class="sbtn ig" href="https://www.instagram.com/mayamirai9/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><span>Instagram<small>@mayamirai9</small></span></a>
+  </div>
+
+  <h2 id="t-abouth"></h2>
+  <p class="about" id="about"></p>
+
+  <h2 id="t-infoh"></h2>
+  <dl class="panel" id="rows"></dl>
+</main>
+
+<footer>
+  <div class="logo"><b>MAYA</b><span>MIRAI</span></div>
+  <p id="lic"></p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const C={tel:"+81-80-1275-3547",mail:"z.tsogkhuu@mayass.com",web:"https://mayamirai.jp/",otel:"+81-3-6831-0261",fax:"+81-3-6831-0922"};
+const T={
+ja:{name:"ツォグフ ゾルバヤル",ruby:"Tsogkhuu Zolbayar（ゾロ）",role:"入学アドバイザー",hint:"カードをタップすると裏面を表示",cname:"ツォグフ ゾルバヤル <em>（ゾロ）</em>",crole:"入学アドバイザー／外国人材紹介",cco:"株式会社MAYA MIRAI",caddr:"〒163-0227<br>東京都新宿区西新宿2-6-1<br>新宿住友ビル27F",ctag:"日本留学支援・外国人材紹介",clic:"有料職業紹介事業<br>13-ユ-313959<br>登録支援機関 22登-006919",svch:"サービス",svc:[["Study in Japan","日本留学支援",["日本語学校からの進学相談","大学・専門学校への出願サポート","日本語・モンゴル語で対応"]],["For companies","企業様へ",["外国人材のご紹介（特定技能・技人国）","有料職業紹介事業の許可を取得","登録支援機関として入社後もサポート"]]],langtags:["日本語","Монгол хэл"],
+ save:"連絡先を保存",call:"電話",mail:"メール",web:"会社HP",map:"地図",
+ schoolsh:"担当校",schools:[["SIDC","島根ITデザインカレッジ"],["SU","淑徳大学 別科"],["JAA","Japan Architecture Academy"]],more:"ほか",net:["全国の日本語学校","約40校","と連携しています"],
+ snsh:"動画・SNS",yt:"モンゴル人スタッフのインタビュー",ytd:"MAYAホールディングス／MAYA MIRAIのオフィスの様子と、ここで働くモンゴル人スタッフへのインタビューです。日本の会社でどんなふうに働いているのかがわかります。",fb:"ページを見る",
+ abouth:"メッセージ",about:"日本語学校で学ぶ留学生の進学相談・出願サポートを担当しています。日本語・モンゴル語で対応できます。お気軽にご連絡ください。",
+ infoh:"連絡先",rows:[["携帯","080-1275-3547"],["モンゴル番号","+976-7210-6385","モンゴルから国内料金で通話できます"],["メール",C.mail],["会社","株式会社MAYA MIRAI"],["住所","〒163-0227 東京都新宿区西新宿2-6-1 新宿住友ビル27F"],["TEL（代表）","03-6831-0261"],["FAX","03-6831-0922"]],
+ lic:"株式会社MAYA MIRAI<br>有料職業紹介事業 13-ユ-313959｜登録支援機関 22登-006919",copy:"コピー",copied:"コピーしました",saved:"連絡先ファイルを作成しました",fail:"保存できない環境です。番号とメールをコピーしてください"},
+en:{name:"Tsogkhuu Zolbayar",ruby:"Zolo · ツォグフ ゾルバヤル",role:"Admissions Advisor",hint:"Tap the card to see the back",cname:"Tsogkhuu Zolbayar <em>(Zolo)</em>",crole:"Admissions Advisor · Recruitment",cco:"MAYA MIRAI, Inc.",caddr:"Shinjuku Sumitomo Bldg 27F,<br>2-6-1 Nishi-Shinjuku, Shinjuku-ku,<br>Tokyo 163-0227 Japan",ctag:"Study in Japan support · Foreign talent recruitment",clic:"Licensed employment agency<br>13-ユ-313959<br>Registered support org. 22登-006919",svch:"Services",svc:[["Study in Japan","Study in Japan support",["Counselling after language school","Application support for universities and colleges","Japanese and Mongolian"]],["For companies","Companies in Japan",["Introducing foreign talent (Specified Skilled Worker, Engineer/Specialist in Humanities)","Licensed employment agency","Registered support organization: support after hiring"]]],langtags:["Japanese","Mongolian"],
+ save:"Save contact",call:"Call",mail:"Email",web:"Website",map:"Map",
+ schoolsh:"Schools I advise for",schools:[["SIDC","Shimane IT Design College"],["SU","Shukutoku University (Bekka program)"],["JAA","Japan Architecture Academy"]],more:"and more",net:["Partnered with","about 40","Japanese language schools across Japan"],
+ snsh:"Videos & social",yt:"Interview with a Mongolian staff member",ytd:"A look inside the MAYA Holding / MAYA MIRAI office and an interview with a Mongolian staff member who works here — what working at a Japanese company is really like.",fb:"Visit page",
+ abouth:"Message",about:"I support international students at Japanese language schools with their next step into college in Japan, from counselling to applications. I speak Japanese and Mongolian.",
+ infoh:"Contact",rows:[["Mobile",C.tel],["Mongolia line","+976-7210-6385","Call from Mongolia at local rates"],["Email",C.mail],["Company","MAYA MIRAI, Inc."],["Address","Shinjuku Sumitomo Bldg 27F, 2-6-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 163-0227, Japan"],["Office",C.otel],["Fax",C.fax]],
+ lic:"MAYA MIRAI, Inc.<br>Licensed employment agency 13-ユ-313959 · Registered support organization 22登-006919",copy:"Copy",copied:"Copied",saved:"Contact file created",fail:"Saving isn't allowed here. Please copy the number and email."},
+mn:{name:"Цогхүү Золбаяр",ruby:"Tsogkhuu Zolbayar (Zolo)",role:"Элсэлтийн зөвлөх",hint:"Картыг дарвал ар тал харагдана",cname:"Цогхүү Золбаяр <em>(Золоо)</em>",crole:"Элсэлтийн зөвлөх · Ажилтан зуучлал",cco:"MAYA MIRAI Inc.",caddr:"Япон, Токио, Шинжүкү дүүрэг,<br>Ниши-Шинжүкү 2-6-1,<br>Sumitomo Bldg 27F, 163-0227",ctag:"Японд суралцах дэмжлэг · Гадаад ажилтан зуучлал",clic:"Хөдөлмөр зуучлалын зөвшөөрөл<br>13-ユ-313959<br>Дэмжлэгийн байгууллага<br>22登-006919",svch:"Үйлчилгээ",svc:[["Study in Japan","Японд суралцах дэмжлэг",["Хэлний сургуулийн дараах суралцах зөвлөгөө","Их сургууль, мэргэжлийн сургуульд бүртгүүлэх дэмжлэг","Япон, монгол хэлээр"]],["For companies","Компаниудад",["Гадаад ажилтан зуучлал (特定技能・技人国)","Хөдөлмөр зуучлалын тусгай зөвшөөрөлтэй","Бүртгэлтэй дэмжлэгийн байгууллага: ажилд орсны дараах дэмжлэг"]]],langtags:["Япон хэл","Монгол хэл"],
+ save:"Холбоо барих хадгалах",call:"Залгах",mail:"Имэйл",web:"Сайт",map:"Байршил",
+ schoolsh:"Элсэлтийн зөвлөгөө өгдөг сургуулиуд",schools:[["SIDC","Shimane IT Design College"],["SU","Shukutoku University – Бэкка (бэлтгэл хөтөлбөр)"],["JAA","Japan Architecture Academy"]],more:"гэх мэт",net:["Япон даяарх","40 орчим","хэлний сургуультай хамтран ажилладаг"],
+ snsh:"Видео ба сошиал",yt:"Монгол ажилтны ярилцлага",ytd:"MAYA Holding / MAYA MIRAI-ийн оффисын орчин болон энд ажилладаг монгол ажилтны ярилцлага. Японы компанид хэрхэн ажилладгийг харуулсан видео.",fb:"Пэйж үзэх",
+ abouth:"Мэндчилгээ",about:"Японы хэлний сургуульд суралцаж буй гадаад оюутнуудад Японд цааш суралцах зөвлөгөө өгч, бүртгэл, материал бүрдүүлэхэд нь тусалдаг. Япон, монгол хэлээр харилцана.",
+ infoh:"Холбоо барих",rows:[["Утас",C.tel],["Монгол дугаар","7210-6385","Монголоос монгол тарифаар залгана"],["Имэйл",C.mail],["Компани","MAYA MIRAI Inc."],["Хаяг","Shinjuku Sumitomo Bldg 27F, 2-6-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 163-0227, Япон"],["Оффис",C.otel],["Факс",C.fax]],
+ lic:"MAYA MIRAI Inc.<br>Хөдөлмөр зуучлалын зөвшөөрөл 13-ユ-313959 · Бүртгэлтэй дэмжлэгийн байгууллага 22登-006919",copy:"Хуулах",copied:"Хуулагдлаа",saved:"Контакт файл үүслээ",fail:"Энд хадгалах боломжгүй. Утас, имэйлийг хуулж авна уу."}
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L="ja",dl=null;
+try{const s=localStorage.getItem("zolo-lang");if(T[s])L=s;else if(/^mn/.test(navigator.language))L="mn";else if(!/^ja/.test(navigator.language))L="en";}catch(e){}
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),1800)};
+function render(){
+  const t=T[L];document.documentElement.lang=L;
+  $("about").textContent=t.about;
+  [["c-name","cname"],["c-role","crole"],["c-co","cco"],["c-co2","cco"],["c-addr","caddr"],["c-tag","ctag"],["c-lic","clic"]].forEach(([id,k])=>$(id).innerHTML=t[k]);
+  $("svc").innerHTML=t.svc.map(([g,h,l])=>`<div><span class="tag">${esc(g)}</span><b>${esc(h)}</b><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+  $("lic").innerHTML=t.lic;
+  ["hint","svch","save","call","mail","web","map","snsh","yt","ytd","fb","abouth","infoh"].forEach(k=>$("t-"+k).textContent=t[k]);
+  $("net").innerHTML=`<span>${esc(t.net[0])}</span><b>${esc(t.net[1])}</b><span>${esc(t.net[2])}</span>`;
+  $("rows").innerHTML=t.rows.map(([k,v,n],i)=>`<div class="row"><dt>${esc(k)}</dt><dd>${/^[+\d][\d\- ]+$/.test(v)?`<span class="num">${esc(v)}</span>`:esc(v)}${n?`<small class="note">${esc(n)}</small>`:""}</dd>${i==3?"<span></span>":`<button class="copy" data-v="${esc(v)}" aria-label="${esc(t.copy)}"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>`}</div>`).join("");
+  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==L));
+}
+document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;L=b.dataset.l;try{localStorage.setItem("zolo-lang",L)}catch(_){}render()});
+$("flip").addEventListener("click",()=>$("flip").classList.toggle("on"));
+$("flip").addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();$("flip").classList.toggle("on")}});
+$("rows").addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;
+  try{await navigator.clipboard.writeText(b.dataset.v);b.classList.add("ok");toast(T[L].copied);setTimeout(()=>b.classList.remove("ok"),1500)}catch(_){toast(T[L].fail)}});
+$("save").addEventListener("click",()=>{
+  const v=["BEGIN:VCARD","VERSION:3.0","N:Tsogkhuu;Zolbayar;;;","FN:Tsogkhuu Zolbayar (Zolo)","X-PHONETIC-FIRST-NAME:ゾルバヤル","X-PHONETIC-LAST-NAME:ツォグフ","NICKNAME:Zolo,ゾロ",
+   "ORG:MAYA MIRAI\\, Inc.;株式会社MAYA MIRAI","TITLE:Admissions Advisor & Recruitment / 入学アドバイザー・外国人材紹介",
+   "TEL;TYPE=CELL:"+C.tel,"TEL;TYPE=CELL:+976-7210-6385","TEL;TYPE=WORK,VOICE:"+C.otel,"TEL;TYPE=WORK,FAX:"+C.fax,"EMAIL;TYPE=WORK:"+C.mail,
+   "ADR;TYPE=WORK:;;新宿住友ビル27F 西新宿2-6-1;新宿区;東京都;163-0227;Japan","URL:"+C.web,
+   "X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/profile.php?id=100091641070145","X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/mayamirai9/","END:VCARD"].join("\r\n");
+  const fn="Zolo_MAYA_MIRAI.vcf";
+  if(dl){dl.save({filename:fn,data:v}).then(()=>toast(T[L].saved),()=>toast(T[L].fail));return}
+  try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([v],{type:"text/vcard"}));a.download=fn;document.body.appendChild(a);a.click();a.remove();toast(T[L].saved)}
+  catch(_){toast(T[L].fail)}
+});
+if(window.claude&&window.claude.use){window.claude.use("downloads").then(d=>{dl=d}).catch(()=>{})}
+render();
+}
+</script>
+</body>
+</html>
